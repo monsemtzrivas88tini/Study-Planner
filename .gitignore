@@ -1,0 +1,14 @@
+Compiled program
+
+*.exe
+*.out
+*.o
+
+Temporary files
+
+*.tmp
+*.log
+
+Personal task data
+
+tasks.txt
